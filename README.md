@@ -1,6 +1,6 @@
 # Football Results Scraper
 
-A practice project: collects Bundesliga fixtures and results from the free
+Project collects Bundesliga fixtures and results from the free
 [OpenLigaDB](https://www.openligadb.de) API and saves them to a CSV file.
 
 ## Run it
